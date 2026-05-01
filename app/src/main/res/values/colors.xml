@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand / Primary -->
+    <color name="primary">#5C6BC0</color>       <!-- Indigo 400 -->
+    <color name="primaryDark">#3949AB</color>   <!-- Indigo 600 -->
+
+    <!-- Accent / Action -->
+    <color name="accent">#26A69A</color>        <!-- Teal 400 -->
+    <color name="success">#4CAF50</color>       <!-- Green 500 -->
+    <color name="error">#EF5350</color>         <!-- Red 400 -->
+
+    <!-- Backgrounds -->
+    <color name="background">#F0F2FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surfaceVariant">#E8EAF6</color>
+
+    <!-- Text -->
+    <color name="textPrimary">#020240</color>
+    <color name="textSecondary">#6B7280</color>
+    <color name="white">#FFFFFF</color>
+    <color name="dividerColor">#E0E0E0</color>
+    <color name="accentDark">#00897B</color>
+</resources>

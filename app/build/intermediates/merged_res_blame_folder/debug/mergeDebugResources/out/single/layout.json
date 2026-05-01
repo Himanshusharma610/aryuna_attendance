@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-mergeDebugResources-40:/layout/activity_attendance.xml",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/layout/activity_attendance.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-mergeDebugResources-40:/layout/activity_main.xml",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-mergeDebugResources-40:/layout/item_name.xml",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/layout/item_name.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-mergeDebugResources-40:/layout/bottom_sheet_export.xml",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/layout/bottom_sheet_export.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-mergeDebugResources-40:/layout/dialog_add_student.xml",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/layout/dialog_add_student.xml"
+    },
+    {
+        "merged": "com.founda.attendance.app-mergeDebugResources-40:/layout/activity_main.xml",
+        "source": "com.founda.attendance.app-main-43:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-mergeDebugResources-40:/layout/activity_splash.xml",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-mergeDebugResources-40:/layout/item_history.xml",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/layout/item_history.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-mergeDebugResources-40:/layout/item_student.xml",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/layout/item_student.xml"
+    }
+]

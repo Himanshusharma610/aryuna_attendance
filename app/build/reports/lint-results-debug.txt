@@ -1,0 +1,335 @@
+/home/himanshu/Music/founda/app/build.gradle:85: Warning: A newer version of androidx.lifecycle:lifecycle-viewmodel-ktx than 2.8.7 is available: 2.10.0 [GradleDependency]
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/build.gradle:86: Warning: A newer version of androidx.lifecycle:lifecycle-runtime-ktx than 2.8.7 is available: 2.10.0 [GradleDependency]
+    implementation 'androidx.lifecycle:lifecycle-runtime-ktx:2.8.7'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/build.gradle:107: Warning: A newer version of androidx.test:core than 1.6.0-beta01 is available: 1.7.0 [GradleDependency]
+    testImplementation 'androidx.test:core:1.6.0-beta01'
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/build.gradle:108: Warning: A newer version of androidx.test.ext:junit than 1.1.5 is available: 1.3.0 [GradleDependency]
+    testImplementation 'androidx.test.ext:junit:1.1.5'
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/build.gradle:109: Warning: A newer version of androidx.test.espresso:espresso-core than 3.5.1 is available: 3.7.0 [GradleDependency]
+    testImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "GradleDependency":
+   This detector looks for usages of libraries where the version you are using
+   is not the current stable release. Using older versions is fine, and there
+   are cases where you deliberately want to stick with an older version.
+   However, you may simply not be aware that a more recent version is
+   available, and that is what this lint check helps find.
+
+/home/himanshu/Music/founda/app/build.gradle:82: Warning: A newer version of org.jetbrains.kotlinx:kotlinx-coroutines-android than 1.7.3 is available: 1.10.2 [NewerVersionAvailable]
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/build.gradle:90: Warning: A newer version of org.apache.poi:poi than 4.1.2 is available: 5.5.1 [NewerVersionAvailable]
+    implementation 'org.apache.poi:poi:4.1.2'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/build.gradle:95: Warning: A newer version of org.apache.xmlbeans:xmlbeans than 3.1.0 is available: 5.3.0 [NewerVersionAvailable]
+    implementation 'org.apache.xmlbeans:xmlbeans:3.1.0'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/build.gradle:96: Warning: A newer version of org.apache.commons:commons-compress than 1.21 is available: 1.28.0 [NewerVersionAvailable]
+    implementation 'org.apache.commons:commons-compress:1.21'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/build.gradle:99: Warning: A newer version of com.itextpdf:kernel than 7.2.5 is available: 9.6.0 [NewerVersionAvailable]
+    implementation 'com.itextpdf:kernel:7.2.5'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/build.gradle:100: Warning: A newer version of com.itextpdf:layout than 7.2.5 is available: 9.6.0 [NewerVersionAvailable]
+    implementation 'com.itextpdf:layout:7.2.5'
+                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/build.gradle:101: Warning: A newer version of com.itextpdf:io than 7.2.5 is available: 9.6.0 [NewerVersionAvailable]
+    implementation 'com.itextpdf:io:7.2.5'
+                   ~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/build.gradle:106: Warning: A newer version of org.robolectric:robolectric than 4.11.1 is available: 4.16.1 [NewerVersionAvailable]
+    testImplementation 'org.robolectric:robolectric:4.11.1'
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "NewerVersionAvailable":
+   This detector checks with a central repository to see if there are newer
+   versions available for the dependencies used by this project. This is
+   similar to the GradleDependency check, which checks for newer versions
+   available in the Android SDK tools and libraries, but this works with any
+   MavenCentral dependency, and connects to the library every time, which
+   makes it more flexible but also much slower.
+
+/home/himanshu/.gradle/caches/modules-2/files-2.1/org.bouncycastle/bcpkix-jdk15on/1.70/f81e5af49571a9d5a109a88f239a73ce87055417/bcpkix-jdk15on-1.70.jar: Warning: checkClientTrusted is empty, which could cause insecure network traffic due to trusting arbitrary TLS/SSL certificates presented by peers [TrustAllX509TrustManager]
+/home/himanshu/.gradle/caches/modules-2/files-2.1/org.bouncycastle/bcpkix-jdk15on/1.70/f81e5af49571a9d5a109a88f239a73ce87055417/bcpkix-jdk15on-1.70.jar: Warning: checkClientTrusted is empty, which could cause insecure network traffic due to trusting arbitrary TLS/SSL certificates presented by peers [TrustAllX509TrustManager]
+/home/himanshu/.gradle/caches/modules-2/files-2.1/org.bouncycastle/bcpkix-jdk15on/1.70/f81e5af49571a9d5a109a88f239a73ce87055417/bcpkix-jdk15on-1.70.jar: Warning: checkServerTrusted is empty, which could cause insecure network traffic due to trusting arbitrary TLS/SSL certificates presented by peers [TrustAllX509TrustManager]
+
+   Explanation for issues of type "TrustAllX509TrustManager":
+   This check looks for X509TrustManager implementations whose
+   checkServerTrusted or checkClientTrusted methods do nothing (thus trusting
+   any certificate chain) which could result in insecure network traffic
+   caused by trusting arbitrary TLS/SSL certificates presented by peers.
+
+   https://goo.gle/TrustAllX509TrustManager
+
+/home/himanshu/Music/founda/app/src/main/java/com/founda/attendance/ui/attendance/AttendanceActivity.kt:70: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+            adapter.notifyDataSetChanged()
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/java/com/founda/attendance/ui/records/SimpleRecordAdapter.kt:40: Warning: It will always be more efficient to use more specific change events if you can. Rely on notifyDataSetChanged as a last resort. [NotifyDataSetChanged]
+        notifyDataSetChanged()
+        ~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "NotifyDataSetChanged":
+   The RecyclerView adapter's onNotifyDataSetChanged method does not specify
+   what about the data set has changed, forcing any observers to assume that
+   all existing items and structure may no longer be valid. `LayoutManager`s
+   will be forced to fully rebind and relayout all visible views.
+
+/home/himanshu/Music/founda/app/src/main/res/layout/activity_attendance.xml:7: Warning: Possible overdraw: Root element paints background @color/background with a theme that also paints a background (inferred theme is @style/Theme.FoundaAttendance) [Overdraw]
+    android:background="@color/background">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/activity_main.xml:6: Warning: Possible overdraw: Root element paints background @color/background with a theme that also paints a background (inferred theme is @style/Theme.FoundaAttendance) [Overdraw]
+    android:background="@color/background">
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "Overdraw":
+   If you set a background drawable on a root view, then you should use a
+   custom theme where the theme background is null. Otherwise, the theme
+   background will be painted first, only to have your custom background
+   completely cover it; this is called "overdraw".
+
+   NOTE: This detector relies on figuring out which layouts are associated
+   with which activities based on scanning the Java code, and it's currently
+   doing that using an inexact pattern matching algorithm. Therefore, it can
+   incorrectly conclude which activity the layout is associated with and then
+   wrongly complain that a background-theme is hidden.
+
+   If you want your custom background on multiple pages, then you should
+   consider making a custom theme with your custom background and just using
+   that theme instead of a root element background.
+
+   Of course it's possible that your custom drawable is translucent and you
+   want it to be mixed with the background. However, you will get better
+   performance if you pre-mix the background with your drawable and use that
+   resulting image or color as a custom theme background instead.
+
+/home/himanshu/Music/founda/app/src/main/res/values/colors.xml:15: Warning: The resource R.color.surfaceVariant appears to be unused [UnusedResources]
+    <color name="surfaceVariant">#E8EAF6</color>
+           ~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/values/strings.xml:12: Warning: The resource R.string.empty_students appears to be unused [UnusedResources]
+    <string name="empty_students">No students found.\n\nPlease add students from the dashboard first.</string>
+            ~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/values/strings.xml:13: Warning: The resource R.string.export_title appears to be unused [UnusedResources]
+    <string name="export_title">Export Attendance Report</string>
+            ~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/values/themes.xml:31: Warning: The resource R.style.Theme_FoundaAttendance_Splash appears to be unused [UnusedResources]
+    <style name="Theme.FoundaAttendance.Splash" parent="Theme.FoundaAttendance">
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "UnusedResources":
+   Unused resources make applications larger and slow down builds.
+
+
+   The unused resource check can ignore tests. If you want to include
+   resources that are only referenced from tests, consider packaging them in a
+   test source set instead.
+
+   You can include test sources in the unused resource check by setting the
+   system property lint.unused-resources.include-tests =true, and to exclude
+   them (usually for performance reasons), use
+   lint.unused-resources.exclude-tests =true.
+   ,
+
+   Available options:
+
+   **skip-libraries** (default is true):
+   Whether the unused resource check should skip reporting unused resources in libraries.
+
+   Many libraries will declare resources that are part of the library surface; other modules depending on the library will also reference the resources. To avoid reporting all these resources as unused (in the context of a library), the unused resource check normally skips reporting unused resources in libraries. Instead, run the unused resource check on the consuming app module (along with `checkDependencies=true`).
+
+   However, there are cases where you want to check that all the resources declared in a library are used; in that case, you can disable the skip option.
+
+   To configure this option, use a `lint.xml` file with an <option> like this:
+
+   ```xml
+   <lint>
+       <issue id="UnusedResources">
+           <option name="skip-libraries" value="true" />
+       </issue>
+   </lint>
+   ```
+
+/home/himanshu/Music/founda/app/src/main/java/com/founda/attendance/ui/attendance/AttendanceAdapter.kt:41: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+        holder.tvName.text = "${item.name} (ID: ${item.id})"
+                             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/java/com/founda/attendance/ui/attendance/AttendanceAdapter.kt:41: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        holder.tvName.text = "${item.name} (ID: ${item.id})"
+                                          ~~~~~~
+/home/himanshu/Music/founda/app/src/main/java/com/founda/attendance/ui/export/ExportBottomSheet.kt:90: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.tvRangeStart.text = "From: ${DateUtils.displayFormat(rangeStart)}"
+                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/java/com/founda/attendance/ui/export/ExportBottomSheet.kt:90: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.tvRangeStart.text = "From: ${DateUtils.displayFormat(rangeStart)}"
+                                             ~~~~~~
+/home/himanshu/Music/founda/app/src/main/java/com/founda/attendance/ui/export/ExportBottomSheet.kt:98: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+                binding.tvRangeEnd.text = "To: ${DateUtils.displayFormat(rangeEnd)}"
+                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/java/com/founda/attendance/ui/export/ExportBottomSheet.kt:98: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+                binding.tvRangeEnd.text = "To: ${DateUtils.displayFormat(rangeEnd)}"
+                                           ~~~~
+/home/himanshu/Music/founda/app/src/main/java/com/founda/attendance/ui/main/MainActivity.kt:110: Warning: Number formatting does not take into account locale settings. Consider using String.format instead. [SetTextI18n]
+            binding.tvTotalStudents.text = stats[0].toString()
+                                           ~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/java/com/founda/attendance/ui/main/MainActivity.kt:111: Warning: Number formatting does not take into account locale settings. Consider using String.format instead. [SetTextI18n]
+            binding.tvTotalVolunteers.text = stats[1].toString()
+                                             ~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/java/com/founda/attendance/ui/main/MainActivity.kt:112: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            binding.tvStudentAttendanceTotal.text = "Total attendance records: ${stats[2]}"
+                                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/java/com/founda/attendance/ui/main/MainActivity.kt:112: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            binding.tvStudentAttendanceTotal.text = "Total attendance records: ${stats[2]}"
+                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/java/com/founda/attendance/ui/main/MainActivity.kt:113: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+            binding.tvVolunteerAttendanceTotal.text = "Total attendance records: ${stats[3]}"
+                                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/java/com/founda/attendance/ui/main/MainActivity.kt:113: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+            binding.tvVolunteerAttendanceTotal.text = "Total attendance records: ${stats[3]}"
+                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/java/com/founda/attendance/ui/records/SimpleRecordAdapter.kt:34: Warning: Do not concatenate text displayed with setText. Use resource string with placeholders. [SetTextI18n]
+        holder.tvId.text = "System ID: ${item.first}"
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/java/com/founda/attendance/ui/records/SimpleRecordAdapter.kt:34: Warning: String literal in setText can not be translated. Use Android resources instead. [SetTextI18n]
+        holder.tvId.text = "System ID: ${item.first}"
+                            ~~~~~~~~~~~
+
+   Explanation for issues of type "SetTextI18n":
+   When calling TextView#setText
+   * Never call Number#toString() to format numbers; it will not handle
+   fraction separators and locale-specific digits properly. Consider using
+   String#format with proper format specifications (%d or %f) instead.
+   * Do not pass a string literal (e.g. "Hello") to display text. Hardcoded
+   text can not be properly translated to other languages. Consider using
+   Android resource strings instead.
+   * Do not build messages by concatenating text chunks. Such messages can not
+   be properly translated.
+
+   https://developer.android.com/guide/topics/resources/localization.html
+
+/home/himanshu/Music/founda/app/src/main/res/layout/activity_attendance.xml:17: Warning: Hardcoded string "No students found.nnPlease add students from the dashboard first.", should use @string resource [HardcodedText]
+        android:text="No students found.\n\nPlease add students from the dashboard first."
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/activity_main.xml:30: Warning: Hardcoded string "App Logo", should use @string resource [HardcodedText]
+                android:contentDescription="App Logo" />
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/activity_main.xml:44: Warning: Hardcoded string "Offline Tracking System", should use @string resource [HardcodedText]
+                android:text="Offline Tracking System"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/activity_main.xml:53: Warning: Hardcoded string "STUDENTS", should use @string resource [HardcodedText]
+                android:text="STUDENTS"
+                ~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/activity_main.xml:88: Warning: Hardcoded string "VOLUNTEERS", should use @string resource [HardcodedText]
+                android:text="VOLUNTEERS"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/activity_main.xml:153: Warning: Hardcoded string "System Records", should use @string resource [HardcodedText]
+                android:text="System Records"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/activity_main.xml:162: Warning: Hardcoded string "Overview of all registered data", should use @string resource [HardcodedText]
+                android:text="Overview of all registered data"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/activity_main.xml:183: Warning: Hardcoded string "GRADUATE STUDENTS", should use @string resource [HardcodedText]
+                        android:text="GRADUATE STUDENTS"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/activity_main.xml:192: Warning: Hardcoded string "0", should use @string resource [HardcodedText]
+                        android:text="0"
+                        ~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/activity_main.xml:201: Warning: Hardcoded string "Total attendance records: 0", should use @string resource [HardcodedText]
+                        android:text="Total attendance records: 0"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/activity_main.xml:224: Warning: Hardcoded string "ACTIVE VOLUNTEERS", should use @string resource [HardcodedText]
+                        android:text="ACTIVE VOLUNTEERS"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/activity_main.xml:233: Warning: Hardcoded string "0", should use @string resource [HardcodedText]
+                        android:text="0"
+                        ~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/activity_main.xml:242: Warning: Hardcoded string "Total attendance records: 0", should use @string resource [HardcodedText]
+                        android:text="Total attendance records: 0"
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/activity_main.xml:262: Warning: Hardcoded string "ALL REGISTERED STUDENTS", should use @string resource [HardcodedText]
+                android:text="ALL REGISTERED STUDENTS"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/activity_main.xml:280: Warning: Hardcoded string "ALL REGISTERED VOLUNTEERS", should use @string resource [HardcodedText]
+                android:text="ALL REGISTERED VOLUNTEERS"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/activity_main.xml:297: Warning: Hardcoded string "Records are stored locally and can be exported as Excel files.", should use @string resource [HardcodedText]
+                android:text="Records are stored locally and can be exported as Excel files."
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/menu/bottom_nav_menu.xml:6: Warning: Hardcoded string "Dashboard", should use @string resource [HardcodedText]
+        android:title="Dashboard" />
+        ~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/menu/bottom_nav_menu.xml:10: Warning: Hardcoded string "Record", should use @string resource [HardcodedText]
+        android:title="Record" />
+        ~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/bottom_sheet_export.xml:17: Warning: Hardcoded string "Export Attendance Report", should use @string resource [HardcodedText]
+            android:text="Export Attendance Report"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/bottom_sheet_export.xml:26: Warning: Hardcoded string "Select a period and export to .xlsx", should use @string resource [HardcodedText]
+            android:text="Select a period and export to .xlsx"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/bottom_sheet_export.xml:35: Warning: Hardcoded string "Select Participant Type", should use @string resource [HardcodedText]
+            android:text="Select Participant Type"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/bottom_sheet_export.xml:55: Warning: Hardcoded string "Students", should use @string resource [HardcodedText]
+                android:text="Students"
+                ~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/bottom_sheet_export.xml:64: Warning: Hardcoded string "Volunteers", should use @string resource [HardcodedText]
+                android:text="Volunteers"
+                ~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/bottom_sheet_export.xml:73: Warning: Hardcoded string "Select Report Period", should use @string resource [HardcodedText]
+            android:text="Select Report Period"
+            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/bottom_sheet_export.xml:94: Warning: Hardcoded string "Day", should use @string resource [HardcodedText]
+                android:text="Day"
+                ~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/bottom_sheet_export.xml:103: Warning: Hardcoded string "Month", should use @string resource [HardcodedText]
+                android:text="Month"
+                ~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/bottom_sheet_export.xml:112: Warning: Hardcoded string "Range", should use @string resource [HardcodedText]
+                android:text="Range"
+                ~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/bottom_sheet_export.xml:194: Warning: Hardcoded string "From: —", should use @string resource [HardcodedText]
+                android:text="From: —"
+                ~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/bottom_sheet_export.xml:213: Warning: Hardcoded string "To: —", should use @string resource [HardcodedText]
+                android:text="To: —"
+                ~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/dialog_add_student.xml:11: Warning: Hardcoded string "Student Full Name", should use @string resource [HardcodedText]
+        android:hint="Student Full Name"
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/dialog_add_student.xml:28: Warning: Hardcoded string "A unique ID will be auto-assigned.", should use @string resource [HardcodedText]
+        android:text="A unique ID will be auto-assigned."
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/item_name.xml:38: Warning: Hardcoded string "Delete", should use @string resource [HardcodedText]
+        android:contentDescription="Delete" />
+        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/himanshu/Music/founda/app/src/main/res/layout/item_student.xml:57: Warning: Hardcoded string "Present", should use @string resource [HardcodedText]
+                android:text="Present"
+                ~~~~~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "HardcodedText":
+   Hardcoding text attributes directly in layout files is bad for several
+   reasons:
+
+   * When creating configuration variations (for example for landscape or
+   portrait) you have to repeat the actual text (and keep it up to date when
+   making changes)
+
+   * The application cannot be translated to other languages by just adding
+   new translations for existing string resources.
+
+   There are quickfixes to automatically extract this hardcoded string into a
+   resource lookup.
+
+/home/himanshu/Music/founda/app/src/main/res/layout/item_student.xml:51: Warning: When you define paddingEnd you should probably also define paddingStart for right-to-left symmetry [RtlSymmetry]
+                android:paddingEnd="8dp" />
+                ~~~~~~~~~~~~~~~~~~
+
+   Explanation for issues of type "RtlSymmetry":
+   If you specify padding or margin on the left side of a layout, you should
+   probably also specify padding on the right side (and vice versa) for
+   right-to-left layout symmetry.
+
+0 errors, 72 warnings

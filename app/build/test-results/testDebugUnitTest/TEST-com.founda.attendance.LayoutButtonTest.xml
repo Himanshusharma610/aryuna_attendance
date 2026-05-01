@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.founda.attendance.LayoutButtonTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-04-26T21:18:31.361Z" hostname="fedora" time="0.154">
+  <properties/>
+  <testcase name="testButtonLayoutHeightsAndText" classname="com.founda.attendance.LayoutButtonTest" time="0.14"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

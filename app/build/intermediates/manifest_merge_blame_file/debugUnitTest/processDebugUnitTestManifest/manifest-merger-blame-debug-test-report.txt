@@ -1,0 +1,253 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.founda.attendance" >
+4
+5    <uses-sdk
+5-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:5:5-7:41
+6        android:minSdkVersion="26"
+6-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:6:9-35
+7        android:targetSdkVersion="37" />
+7-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:7:9-38
+8
+9    <!--
+10      Storage permissions:
+11      • Android 10+ (API 29+): NO permission needed — we use MediaStore.Downloads.
+12      • Android 9 and below: WRITE_EXTERNAL_STORAGE is required.
+13        maxSdkVersion="28" ensures it is NOT requested on modern devices.
+14    -->
+15    <uses-permission
+15-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:15:5-17:38
+16        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+16-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:16:9-65
+17        android:maxSdkVersion="28" />
+17-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:17:9-35
+18    <uses-permission
+18-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:18:5-20:38
+19        android:name="android.permission.READ_EXTERNAL_STORAGE"
+19-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:19:9-64
+20        android:maxSdkVersion="28" />
+20-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:20:9-35
+21
+22    <queries>
+22-->[androidx.test:runner:1.5.2] /home/himanshu/.gradle/caches/9.4.1/transforms/a786da1c013f27dc69becb7ab0ae5a0d/transformed/runner-1.5.2/AndroidManifest.xml:24:5-28:15
+23        <package android:name="androidx.test.orchestrator" />
+23-->[androidx.test:runner:1.5.2] /home/himanshu/.gradle/caches/9.4.1/transforms/a786da1c013f27dc69becb7ab0ae5a0d/transformed/runner-1.5.2/AndroidManifest.xml:25:9-62
+23-->[androidx.test:runner:1.5.2] /home/himanshu/.gradle/caches/9.4.1/transforms/a786da1c013f27dc69becb7ab0ae5a0d/transformed/runner-1.5.2/AndroidManifest.xml:25:18-59
+24        <package android:name="androidx.test.services" />
+24-->[androidx.test:runner:1.5.2] /home/himanshu/.gradle/caches/9.4.1/transforms/a786da1c013f27dc69becb7ab0ae5a0d/transformed/runner-1.5.2/AndroidManifest.xml:26:9-58
+24-->[androidx.test:runner:1.5.2] /home/himanshu/.gradle/caches/9.4.1/transforms/a786da1c013f27dc69becb7ab0ae5a0d/transformed/runner-1.5.2/AndroidManifest.xml:26:18-55
+25        <package android:name="com.google.android.apps.common.testing.services" />
+25-->[androidx.test:runner:1.5.2] /home/himanshu/.gradle/caches/9.4.1/transforms/a786da1c013f27dc69becb7ab0ae5a0d/transformed/runner-1.5.2/AndroidManifest.xml:27:9-83
+25-->[androidx.test:runner:1.5.2] /home/himanshu/.gradle/caches/9.4.1/transforms/a786da1c013f27dc69becb7ab0ae5a0d/transformed/runner-1.5.2/AndroidManifest.xml:27:18-80
+26    </queries>
+27
+28    <uses-permission android:name="android.permission.REORDER_TASKS" />
+28-->[androidx.test:core:1.6.0-beta01] /home/himanshu/.gradle/caches/9.4.1/transforms/c9387981124182e21fabe385fc1f9bf1/transformed/core-1.6.0-beta01/AndroidManifest.xml:24:5-72
+28-->[androidx.test:core:1.6.0-beta01] /home/himanshu/.gradle/caches/9.4.1/transforms/c9387981124182e21fabe385fc1f9bf1/transformed/core-1.6.0-beta01/AndroidManifest.xml:24:22-69
+29
+30    <permission
+30-->[androidx.core:core:1.18.0] /home/himanshu/.gradle/caches/9.4.1/transforms/62a4eb569c85c554eaf644583a28e86e/transformed/core-1.18.0/AndroidManifest.xml:22:5-24:47
+31        android:name="com.founda.attendance.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+31-->[androidx.core:core:1.18.0] /home/himanshu/.gradle/caches/9.4.1/transforms/62a4eb569c85c554eaf644583a28e86e/transformed/core-1.18.0/AndroidManifest.xml:23:9-81
+32        android:protectionLevel="signature" />
+32-->[androidx.core:core:1.18.0] /home/himanshu/.gradle/caches/9.4.1/transforms/62a4eb569c85c554eaf644583a28e86e/transformed/core-1.18.0/AndroidManifest.xml:24:9-44
+33
+34    <uses-permission android:name="com.founda.attendance.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+34-->[androidx.core:core:1.18.0] /home/himanshu/.gradle/caches/9.4.1/transforms/62a4eb569c85c554eaf644583a28e86e/transformed/core-1.18.0/AndroidManifest.xml:26:5-97
+34-->[androidx.core:core:1.18.0] /home/himanshu/.gradle/caches/9.4.1/transforms/62a4eb569c85c554eaf644583a28e86e/transformed/core-1.18.0/AndroidManifest.xml:26:22-94
+35
+36    <application
+36-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:22:5-58:19
+37        android:allowBackup="true"
+37-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:23:9-35
+38        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+38-->[androidx.core:core:1.18.0] /home/himanshu/.gradle/caches/9.4.1/transforms/62a4eb569c85c554eaf644583a28e86e/transformed/core-1.18.0/AndroidManifest.xml:28:18-86
+39        android:debuggable="true"
+40        android:icon="@drawable/ic_launcher"
+40-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:24:9-45
+41        android:label="@string/app_name"
+41-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:25:9-41
+42        android:roundIcon="@drawable/ic_launcher"
+42-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:26:9-50
+43        android:supportsRtl="true"
+43-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:27:9-35
+44        android:theme="@style/Theme.FoundaAttendance" >
+44-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:28:9-54
+45
+46        <!-- Dashboard / Entry point -->
+47        <activity
+47-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:31:9-40:20
+48            android:name="com.founda.attendance.ui.main.MainActivity"
+48-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:32:13-70
+49            android:exported="true"
+49-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:33:13-36
+50            android:windowSoftInputMode="adjustResize" >
+50-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:34:13-55
+51            <intent-filter>
+51-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:35:13-39:29
+52                <action android:name="android.intent.action.MAIN" />
+52-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:36:17-69
+52-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:36:25-66
+53
+54                <category android:name="android.intent.category.LAUNCHER" />
+54-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:38:17-77
+54-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:38:27-74
+55            </intent-filter>
+56        </activity>
+57
+58        <!-- Attendance marking screen -->
+59        <activity
+59-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:43:9-46:58
+60            android:name="com.founda.attendance.ui.attendance.AttendanceActivity"
+60-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:44:13-82
+61            android:exported="false"
+61-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:45:13-37
+62            android:windowSoftInputMode="adjustResize" />
+62-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:46:13-55
+63
+64        <provider
+64-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:48:9-57:20
+65            android:id="@+id/fileProvider"
+65-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:49:13-43
+66            android:name="androidx.core.content.FileProvider"
+66-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:50:13-62
+67            android:authorities="com.founda.attendance.fileprovider"
+67-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:51:13-69
+68            android:exported="false"
+68-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:52:13-37
+69            android:grantUriPermissions="true" >
+69-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:53:13-47
+70            <meta-data
+70-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:54:13-56:54
+71                android:name="android.support.FILE_PROVIDER_PATHS"
+71-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:55:17-67
+72                android:resource="@xml/file_paths" />
+72-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:56:17-51
+73        </provider>
+74
+75        <activity
+75-->[androidx.test:core:1.6.0-beta01] /home/himanshu/.gradle/caches/9.4.1/transforms/c9387981124182e21fabe385fc1f9bf1/transformed/core-1.6.0-beta01/AndroidManifest.xml:27:9-34:20
+76            android:name="androidx.test.core.app.InstrumentationActivityInvoker$BootstrapActivity"
+76-->[androidx.test:core:1.6.0-beta01] /home/himanshu/.gradle/caches/9.4.1/transforms/c9387981124182e21fabe385fc1f9bf1/transformed/core-1.6.0-beta01/AndroidManifest.xml:28:13-99
+77            android:exported="true"
+77-->[androidx.test:core:1.6.0-beta01] /home/himanshu/.gradle/caches/9.4.1/transforms/c9387981124182e21fabe385fc1f9bf1/transformed/core-1.6.0-beta01/AndroidManifest.xml:29:13-36
+78            android:theme="@style/WhiteBackgroundTheme" >
+78-->[androidx.test:core:1.6.0-beta01] /home/himanshu/.gradle/caches/9.4.1/transforms/c9387981124182e21fabe385fc1f9bf1/transformed/core-1.6.0-beta01/AndroidManifest.xml:30:13-56
+79            <intent-filter android:priority="-100" >
+79-->[androidx.test:core:1.6.0-beta01] /home/himanshu/.gradle/caches/9.4.1/transforms/c9387981124182e21fabe385fc1f9bf1/transformed/core-1.6.0-beta01/AndroidManifest.xml:31:13-33:29
+79-->[androidx.test:core:1.6.0-beta01] /home/himanshu/.gradle/caches/9.4.1/transforms/c9387981124182e21fabe385fc1f9bf1/transformed/core-1.6.0-beta01/AndroidManifest.xml:31:28-51
+80                <category android:name="android.intent.category.LAUNCHER" />
+80-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:38:17-77
+80-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:38:27-74
+81            </intent-filter>
+82        </activity>
+83        <activity
+83-->[androidx.test:core:1.6.0-beta01] /home/himanshu/.gradle/caches/9.4.1/transforms/c9387981124182e21fabe385fc1f9bf1/transformed/core-1.6.0-beta01/AndroidManifest.xml:35:9-42:20
+84            android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity"
+84-->[androidx.test:core:1.6.0-beta01] /home/himanshu/.gradle/caches/9.4.1/transforms/c9387981124182e21fabe385fc1f9bf1/transformed/core-1.6.0-beta01/AndroidManifest.xml:36:13-95
+85            android:exported="true"
+85-->[androidx.test:core:1.6.0-beta01] /home/himanshu/.gradle/caches/9.4.1/transforms/c9387981124182e21fabe385fc1f9bf1/transformed/core-1.6.0-beta01/AndroidManifest.xml:37:13-36
+86            android:theme="@style/WhiteBackgroundTheme" >
+86-->[androidx.test:core:1.6.0-beta01] /home/himanshu/.gradle/caches/9.4.1/transforms/c9387981124182e21fabe385fc1f9bf1/transformed/core-1.6.0-beta01/AndroidManifest.xml:38:13-56
+87            <intent-filter android:priority="-100" >
+87-->[androidx.test:core:1.6.0-beta01] /home/himanshu/.gradle/caches/9.4.1/transforms/c9387981124182e21fabe385fc1f9bf1/transformed/core-1.6.0-beta01/AndroidManifest.xml:31:13-33:29
+87-->[androidx.test:core:1.6.0-beta01] /home/himanshu/.gradle/caches/9.4.1/transforms/c9387981124182e21fabe385fc1f9bf1/transformed/core-1.6.0-beta01/AndroidManifest.xml:31:28-51
+88                <category android:name="android.intent.category.LAUNCHER" />
+88-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:38:17-77
+88-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:38:27-74
+89            </intent-filter>
+90        </activity>
+91        <activity
+91-->[androidx.test:core:1.6.0-beta01] /home/himanshu/.gradle/caches/9.4.1/transforms/c9387981124182e21fabe385fc1f9bf1/transformed/core-1.6.0-beta01/AndroidManifest.xml:43:9-50:20
+92            android:name="androidx.test.core.app.InstrumentationActivityInvoker$EmptyFloatingActivity"
+92-->[androidx.test:core:1.6.0-beta01] /home/himanshu/.gradle/caches/9.4.1/transforms/c9387981124182e21fabe385fc1f9bf1/transformed/core-1.6.0-beta01/AndroidManifest.xml:44:13-103
+93            android:exported="true"
+93-->[androidx.test:core:1.6.0-beta01] /home/himanshu/.gradle/caches/9.4.1/transforms/c9387981124182e21fabe385fc1f9bf1/transformed/core-1.6.0-beta01/AndroidManifest.xml:45:13-36
+94            android:theme="@style/WhiteBackgroundDialogTheme" >
+94-->[androidx.test:core:1.6.0-beta01] /home/himanshu/.gradle/caches/9.4.1/transforms/c9387981124182e21fabe385fc1f9bf1/transformed/core-1.6.0-beta01/AndroidManifest.xml:46:13-62
+95            <intent-filter android:priority="-100" >
+95-->[androidx.test:core:1.6.0-beta01] /home/himanshu/.gradle/caches/9.4.1/transforms/c9387981124182e21fabe385fc1f9bf1/transformed/core-1.6.0-beta01/AndroidManifest.xml:31:13-33:29
+95-->[androidx.test:core:1.6.0-beta01] /home/himanshu/.gradle/caches/9.4.1/transforms/c9387981124182e21fabe385fc1f9bf1/transformed/core-1.6.0-beta01/AndroidManifest.xml:31:28-51
+96                <category android:name="android.intent.category.LAUNCHER" />
+96-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:38:17-77
+96-->/home/himanshu/Music/founda/app/build/intermediates/tmp/manifest/test/debug/tempFile2ProcessTestManifest17763612144097558147.xml:38:27-74
+97            </intent-filter>
+98        </activity>
+99
+100        <provider
+100-->[androidx.emoji2:emoji2:1.3.0] /home/himanshu/.gradle/caches/9.4.1/transforms/a3d44a8210848e62110bd52661e9ef09/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+101            android:name="androidx.startup.InitializationProvider"
+101-->[androidx.emoji2:emoji2:1.3.0] /home/himanshu/.gradle/caches/9.4.1/transforms/a3d44a8210848e62110bd52661e9ef09/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+102            android:authorities="com.founda.attendance.androidx-startup"
+102-->[androidx.emoji2:emoji2:1.3.0] /home/himanshu/.gradle/caches/9.4.1/transforms/a3d44a8210848e62110bd52661e9ef09/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+103            android:exported="false" >
+103-->[androidx.emoji2:emoji2:1.3.0] /home/himanshu/.gradle/caches/9.4.1/transforms/a3d44a8210848e62110bd52661e9ef09/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+104            <meta-data
+104-->[androidx.emoji2:emoji2:1.3.0] /home/himanshu/.gradle/caches/9.4.1/transforms/a3d44a8210848e62110bd52661e9ef09/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+105                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+105-->[androidx.emoji2:emoji2:1.3.0] /home/himanshu/.gradle/caches/9.4.1/transforms/a3d44a8210848e62110bd52661e9ef09/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+106                android:value="androidx.startup" />
+106-->[androidx.emoji2:emoji2:1.3.0] /home/himanshu/.gradle/caches/9.4.1/transforms/a3d44a8210848e62110bd52661e9ef09/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+107            <meta-data
+107-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/himanshu/.gradle/caches/9.4.1/transforms/d4096a6961cf7aed8f2eae7588d3fed2/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+108                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+108-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/himanshu/.gradle/caches/9.4.1/transforms/d4096a6961cf7aed8f2eae7588d3fed2/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+109                android:value="androidx.startup" />
+109-->[androidx.lifecycle:lifecycle-process:2.8.7] /home/himanshu/.gradle/caches/9.4.1/transforms/d4096a6961cf7aed8f2eae7588d3fed2/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+110            <meta-data
+110-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/himanshu/.gradle/caches/9.4.1/transforms/30d336472a6c0ff4a4142d15c52ef437/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+111                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+111-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/himanshu/.gradle/caches/9.4.1/transforms/30d336472a6c0ff4a4142d15c52ef437/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+112                android:value="androidx.startup" />
+112-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/himanshu/.gradle/caches/9.4.1/transforms/30d336472a6c0ff4a4142d15c52ef437/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+113        </provider>
+114
+115        <service
+115-->[androidx.room:room-runtime-android:2.8.4] /home/himanshu/.gradle/caches/9.4.1/transforms/51d842856d94cdaf93e5afef6ae2db5d/transformed/room-runtime/AndroidManifest.xml:24:9-28:63
+116            android:name="androidx.room.MultiInstanceInvalidationService"
+116-->[androidx.room:room-runtime-android:2.8.4] /home/himanshu/.gradle/caches/9.4.1/transforms/51d842856d94cdaf93e5afef6ae2db5d/transformed/room-runtime/AndroidManifest.xml:25:13-74
+117            android:directBootAware="true"
+117-->[androidx.room:room-runtime-android:2.8.4] /home/himanshu/.gradle/caches/9.4.1/transforms/51d842856d94cdaf93e5afef6ae2db5d/transformed/room-runtime/AndroidManifest.xml:26:13-43
+118            android:exported="false" />
+118-->[androidx.room:room-runtime-android:2.8.4] /home/himanshu/.gradle/caches/9.4.1/transforms/51d842856d94cdaf93e5afef6ae2db5d/transformed/room-runtime/AndroidManifest.xml:27:13-37
+119
+120        <receiver
+120-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/himanshu/.gradle/caches/9.4.1/transforms/30d336472a6c0ff4a4142d15c52ef437/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+121            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+121-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/himanshu/.gradle/caches/9.4.1/transforms/30d336472a6c0ff4a4142d15c52ef437/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+122            android:directBootAware="false"
+122-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/himanshu/.gradle/caches/9.4.1/transforms/30d336472a6c0ff4a4142d15c52ef437/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+123            android:enabled="true"
+123-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/himanshu/.gradle/caches/9.4.1/transforms/30d336472a6c0ff4a4142d15c52ef437/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+124            android:exported="true"
+124-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/himanshu/.gradle/caches/9.4.1/transforms/30d336472a6c0ff4a4142d15c52ef437/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+125            android:permission="android.permission.DUMP" >
+125-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/himanshu/.gradle/caches/9.4.1/transforms/30d336472a6c0ff4a4142d15c52ef437/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+126            <intent-filter>
+126-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/himanshu/.gradle/caches/9.4.1/transforms/30d336472a6c0ff4a4142d15c52ef437/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+127                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+127-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/himanshu/.gradle/caches/9.4.1/transforms/30d336472a6c0ff4a4142d15c52ef437/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+127-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/himanshu/.gradle/caches/9.4.1/transforms/30d336472a6c0ff4a4142d15c52ef437/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+128            </intent-filter>
+129            <intent-filter>
+129-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/himanshu/.gradle/caches/9.4.1/transforms/30d336472a6c0ff4a4142d15c52ef437/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+130                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+130-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/himanshu/.gradle/caches/9.4.1/transforms/30d336472a6c0ff4a4142d15c52ef437/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+130-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/himanshu/.gradle/caches/9.4.1/transforms/30d336472a6c0ff4a4142d15c52ef437/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+131            </intent-filter>
+132            <intent-filter>
+132-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/himanshu/.gradle/caches/9.4.1/transforms/30d336472a6c0ff4a4142d15c52ef437/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+133                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+133-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/himanshu/.gradle/caches/9.4.1/transforms/30d336472a6c0ff4a4142d15c52ef437/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+133-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/himanshu/.gradle/caches/9.4.1/transforms/30d336472a6c0ff4a4142d15c52ef437/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+134            </intent-filter>
+135            <intent-filter>
+135-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/himanshu/.gradle/caches/9.4.1/transforms/30d336472a6c0ff4a4142d15c52ef437/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+136                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+136-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/himanshu/.gradle/caches/9.4.1/transforms/30d336472a6c0ff4a4142d15c52ef437/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+136-->[androidx.profileinstaller:profileinstaller:1.4.0] /home/himanshu/.gradle/caches/9.4.1/transforms/30d336472a6c0ff4a4142d15c52ef437/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92
+137            </intent-filter>
+138        </receiver>
+139    </application>
+140
+141</manifest>

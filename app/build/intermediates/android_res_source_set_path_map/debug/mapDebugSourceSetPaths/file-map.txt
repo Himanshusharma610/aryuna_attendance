@@ -1,0 +1,7 @@
+com.founda.attendance.app-pngs-0 /home/himanshu/Music/founda/app/build/generated/res/pngs/debug
+com.founda.attendance.app-updated_navigation_xml-1 /home/himanshu/Music/founda/app/build/generated/updated_navigation_xml/debug
+com.founda.attendance.app-packageDebugResources-2 /home/himanshu/Music/founda/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.founda.attendance.app-packageDebugResources-3 /home/himanshu/Music/founda/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.founda.attendance.app-debug-4 /home/himanshu/Music/founda/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.founda.attendance.app-debug-5 /home/himanshu/Music/founda/app/src/debug/res
+com.founda.attendance.app-main-6 /home/himanshu/Music/founda/app/src/main/res

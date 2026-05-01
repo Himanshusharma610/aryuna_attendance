@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.1.1" type="partial_results">
+    <map id="UnsafeIntentLaunch">
+            <map id="unprotected">
+                <entry
+                    name="com.founda.attendance.ui.main.MainActivity"
+                    boolean="true"/>
+            </map>
+    </map>
+    <map id="UnusedResources">
+        <location id="R.color.surfaceVariant"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/colors.xml"
+            line="15"
+            column="12"
+            startOffset="568"
+            endLine="15"
+            endColumn="33"
+            endOffset="589"/>
+        <location id="R.string.empty_students"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="12"
+            column="13"
+            startOffset="673"
+            endLine="12"
+            endColumn="34"
+            endOffset="694"/>
+        <location id="R.string.export_title"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/strings.xml"
+            line="13"
+            column="13"
+            startOffset="784"
+            endLine="13"
+            endColumn="32"
+            endOffset="803"/>
+        <location id="R.style.Theme_FoundaAttendance_Splash"
+            file="${:app*debug*MAIN*sourceProvider*0*resDir*0}/values/themes.xml"
+            line="31"
+            column="12"
+            startOffset="1352"
+            endLine="31"
+            endColumn="48"
+            endOffset="1388"/>
+        <entry
+            name="model"
+            string="attr[selectableItemBackgroundBorderless(R)],color[nav_item_color(U),primary(U),textSecondary(U),error(U),background(U),accent(U),success(U),textPrimary(U),white(U),surface(U),primaryDark(U),surfaceVariant(D)],drawable[ic_launcher(U),ic_delete(U),ic_home(U),ic_records(U)],id[fileProvider(R),tvEmpty(U),rvStudents(U),btnSubmitAttendance(U),layout_dashboard(D),bottom_navigation(U),btnAddStudent(U),btnMarkAttendance(U),btnAddVolunteer(U),btnMarkVolunteerAttendance(U),btnExportReports(U),layout_records(D),tvTotalStudents(U),tvStudentAttendanceTotal(U),tvTotalVolunteers(U),tvVolunteerAttendanceTotal(U),rvRecordStudents(U),rvRecordVolunteers(U),radioGroupParticipant(U),radioStudent(U),radioVolunteer(D),radioGroupMode(U),radioDayWise(U),radioMonthWise(U),radioCustomRange(U),panelDay(U),btnPickDay(U),tvSelectedDay(U),panelMonth(U),btnPickMonth(U),tvSelectedMonth(U),panelRange(U),btnPickRangeStart(U),tvRangeStart(U),btnPickRangeEnd(U),tvRangeEnd(U),progressExport(U),btnExport(U),btnExportPdf(U),etStudentName(U),btnDelete(U),tvName(U),tvId(U),tvStudentName(U),cbPresent(U),ratingBarProgress(U),nav_dashboard(U),nav_records(U)],layout[activity_attendance(U),activity_main(U),bottom_sheet_export(U),dialog_add_student(U),item_name(U),item_student(U)],menu[bottom_nav_menu(U)],string[app_name(U),btn_submit_attendance(U),btn_add_student(U),btn_mark_attendance(U),btn_add_volunteer(U),btn_mark_volunteer_attendance(U),btn_export_reports(U),btn_select_date(U),btn_select_month(U),btn_start_date(U),btn_end_date(U),btn_export_excel(U),btn_export_pdf(U),empty_students(D),export_title(D)],style[Theme_FoundaAttendance(U),Widget_MaterialComponents_Button_OutlinedButton(R),Widget_MaterialComponents_TextInputLayout_OutlinedBox(R),Theme_MaterialComponents_Light_DarkActionBar(R),FoundaActionBar(U),Widget_AppCompat_ActionBar_Solid(R),FoundaActionBarTitle(U),FoundaActionBarSubtitle(U),TextAppearance_AppCompat_Widget_ActionBar_Title(R),TextAppearance_AppCompat_Widget_ActionBar_Subtitle(R),Theme_FoundaAttendance_Splash(D)],xml[file_paths(U)];1^2^3,e^4,41^5^3^49^2,42^5^16^d^48^2^3^4a^4b^4c^6^4d^4e^7^8^9^1^47,43^8^3^2^4f^58^50^51^52^53^54^6,44^59^3,45^39^8^3^0^e,46^a^8^2^3,47^f^10,57^5a^2^b^6^5^5b,5b^5c^2^5d^5e,5d^5f,5e^60,61^57^2;;;"/>
+    </map>
+
+</incidents>

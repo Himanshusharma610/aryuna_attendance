@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Simple vector launcher icon: indigo background with a white "F" (Founda).
+  Referenced as @drawable/ic_launcher in the manifest — works on all API levels.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background circle -->
+    <path
+        android:fillColor="#5C6BC0"
+        android:pathData="M54,54m-54,0a54,54 0,1 1,108 0a54,54 0,1 1,-108 0" />
+
+    <!-- Letter "F" -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="
+          M35,28 L35,80 L46,80 L46,62 L70,62 L70,52 L46,52 L46,38 L72,38 L72,28 Z" />
+
+</vector>

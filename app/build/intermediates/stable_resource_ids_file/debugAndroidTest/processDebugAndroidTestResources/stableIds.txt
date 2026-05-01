@@ -1,0 +1,2 @@
+com.founda.attendance.test:style/WhiteBackgroundTheme = 0x7f010001
+com.founda.attendance.test:style/WhiteBackgroundDialogTheme = 0x7f010000

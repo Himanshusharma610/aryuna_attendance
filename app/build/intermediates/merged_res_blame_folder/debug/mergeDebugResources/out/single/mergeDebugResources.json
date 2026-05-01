@@ -1,0 +1,114 @@
+[
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/layout_activity_main.xml.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/color_nav_item_color.xml.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/color/nav_item_color.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/layout_bottom_sheet_export.xml.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/layout/bottom_sheet_export.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/drawable_ic_launcher.xml.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/layout_activity_splash.xml.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/drawable_ic_check_circle.xml.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/drawable/ic_check_circle.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/drawable_ic_history.xml.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/drawable/ic_history.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/drawable_ic_delete.xml.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/drawable_header.png.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/drawable/header.png"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/drawable_logo.png.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/drawable/logo.png"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/drawable_ic_download.xml.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/drawable/ic_download.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/raw_splash_video.mp4.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/raw/splash_video.mp4"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/drawable_badge_present.xml.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/drawable/badge_present.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/xml_file_paths.xml.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/xml/file_paths.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/drawable_ic_home.xml.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/menu_bottom_nav_menu.xml.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/drawable_bg_toggle_group.xml.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/drawable/bg_toggle_group.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/drawable_ic_person_add.xml.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/drawable/ic_person_add.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/layout_activity_attendance.xml.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/layout/activity_attendance.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/color_selector_toggle_text.xml.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/color/selector_toggle_text.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/layout_item_name.xml.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/layout/item_name.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/layout_dialog_add_student.xml.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/layout/dialog_add_student.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/drawable_selector_toggle_item.xml.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/drawable/selector_toggle_item.xml"
+    },
+    {
+        "merged": "com.founda.attendance.app-debug-41:/layout_activity_main.xml.flat",
+        "source": "com.founda.attendance.app-main-43:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/layout_item_history.xml.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/layout/item_history.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/layout_item_student.xml.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/layout/item_student.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/drawable_ic_records.xml.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/drawable/ic_records.xml"
+    },
+    {
+        "merged": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-debug-41:/drawable_badge_absent.xml.flat",
+        "source": "/home/himanshu/.gradle/daemon/9.4.1/com.founda.attendance.app-main-43:/drawable/badge_absent.xml"
+    }
+]

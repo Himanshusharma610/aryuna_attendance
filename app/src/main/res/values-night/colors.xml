@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand / Primary -->
+    <color name="primary">#7986CB</color>       <!-- Lighter Indigo for dark mode -->
+    <color name="primaryDark">#303F9F</color>
+
+    <!-- Accent / Action -->
+    <color name="accent">#4DB6AC</color>        <!-- Lighter Teal -->
+    <color name="success">#81C784</color>
+    <color name="error">#E57373</color>
+
+    <!-- Backgrounds -->
+    <color name="background">#121212</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="surfaceVariant">#2C2C2C</color>
+
+    <!-- Text -->
+    <color name="textPrimary">#E1E1E1</color>
+    <color name="textSecondary">#B0B0B0</color>
+    <color name="white">#1E1E1E</color> <!-- In dark mode, 'white' surfaces should be dark -->
+    <color name="dividerColor">#333333</color>
+    <color name="accentDark">#00695C</color>
+</resources>

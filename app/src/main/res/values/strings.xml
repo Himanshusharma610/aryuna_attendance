@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Foundation attendance</string>
+    <string name="btn_add_student">Add New Student</string>
+    <string name="btn_mark_attendance">Mark Student Attendance</string>
+    <string name="btn_add_volunteer">Add New Volunteer</string>
+    <string name="btn_mark_volunteer_attendance">Mark Volunteer Attendance</string>
+    <string name="btn_export_reports">Generate Reports</string>
+    <string name="btn_submit_attendance">Submit Attendance</string>
+    <string name="btn_export_excel">Export to Excel (.xls)</string>
+    <string name="btn_export_pdf">Export to PDF (.pdf)</string>
+    <string name="empty_students">No students found.\n\nPlease add students from the dashboard first.</string>
+    <string name="export_title">Export Attendance Report</string>
+    <string name="btn_select_date">Select Date</string>
+    <string name="btn_select_month">Select Month</string>
+    <string name="btn_start_date">Start Date</string>
+    <string name="btn_end_date">End Date</string>
+</resources>

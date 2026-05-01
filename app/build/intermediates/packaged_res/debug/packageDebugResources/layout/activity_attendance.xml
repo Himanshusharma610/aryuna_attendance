@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ui.attendance.AttendanceActivity">
+
+    <!-- Empty state — shown when no students have been added -->
+    <TextView
+        android:id="@+id/tvEmpty"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:padding="32dp"
+        android:text="No students found.\n\nPlease add students from the dashboard first."
+        android:textAlignment="center"
+        android:textColor="@color/textSecondary"
+        android:textSize="16sp"
+        android:visibility="gone"
+        tools:visibility="gone" />
+
+    <!-- Student list -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvStudents"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        tools:listitem="@layout/item_student"
+        tools:itemCount="4" />
+
+    <!-- Divider above button -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/dividerColor" />
+
+    <!-- Submit button pinned at bottom -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSubmitAttendance"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+                android:minHeight="56dp"
+        android:layout_margin="16dp"
+        android:text="@string/btn_submit_attendance"
+        android:textSize="16sp"
+        android:textAllCaps="false"
+        app:backgroundTint="@color/primary" />
+
+</LinearLayout>

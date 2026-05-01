@@ -1,0 +1,4 @@
+com.founda.attendance.test.app-updated_navigation_xml-0 /home/himanshu/Music/founda/app/build/generated/updated_navigation_xml/debugAndroidTest
+com.founda.attendance.test.app-packageDebugAndroidTestResources-1 /home/himanshu/Music/founda/app/build/intermediates/incremental/debugAndroidTest/packageDebugAndroidTestResources/merged.dir
+com.founda.attendance.test.app-packageDebugAndroidTestResources-2 /home/himanshu/Music/founda/app/build/intermediates/incremental/debugAndroidTest/packageDebugAndroidTestResources/stripped.dir
+com.founda.attendance.test.app-debugAndroidTest-3 /home/himanshu/Music/founda/app/build/intermediates/merged_res/debugAndroidTest/mergeDebugAndroidTestResources
